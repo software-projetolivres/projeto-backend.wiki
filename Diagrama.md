@@ -1,1 +1,0 @@
-![teste](https://ibb.co/QJ9tK9q)
