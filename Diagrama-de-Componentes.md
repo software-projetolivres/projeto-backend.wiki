@@ -1,1 +1,1 @@
-![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama%20de%20Componentes.png)Diagrama de Componentes
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama/Diagrama%20de%20Componentes.png)
