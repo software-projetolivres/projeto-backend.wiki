@@ -1,3 +1,1 @@
-
-Exemplo de imagem
-![](https://github.com/software-projetolivres/projeto-backend/blob/main/Diagrama%20Caso%20de%20Uso%20Livres.pdf)
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama%20de%20Caso%20de%20Uso.png)
