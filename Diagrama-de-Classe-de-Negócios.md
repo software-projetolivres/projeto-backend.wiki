@@ -1,1 +1,1 @@
-teste
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama%20de%20Classe%20de%20Neg%C3%B3cios.png)
