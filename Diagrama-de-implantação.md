@@ -1,1 +1,1 @@
-Diagrama de implantação
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png)
