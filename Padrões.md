@@ -1,15 +1,17 @@
-O padrão utilizado para o desenvolvimento do projeto foi implementado em todas as classes com seus devidos sufixos (Service e ServiceImpl). Foi o Service para interface e para implementação o ServiceImpl.
+O padrão GOF que utilizado foi o Facade, implementado em nossas Services.
 
-O Service pode ser localizado em: br.com.livresbs.livres.service O ServiceImpl pode ser localizado em: br.com.livresbs.livres.service.impl
+Esse padrão foi utilizado em todas as classes com sufixo Services e ServiceImpl, sendo a Service uma interface que expõe o contrato e a ServiceImpl implementa esse contrato.
 
-As implementações dos contratos ServiceImpl foram utilizadas através de atividades que compoem as classes de Consumidores e pré-Comunidade.
+As funções implementadas pelos ServicesImpl abstraem o fluxo complexo que ocorre por trás de uma atividade, por exemplo: observe no projeto a Classe LojaService (localizada em “br.com.livresbs.livres.service”):
 
-Não foi utilizado GOF como padrão de projeto, porém, foi utilizado o framework Spring Boot. Dentro deste framework existem 4 camadas são elas;
+Esta classe disponibiliza o contrato da função “listarProdutosDisponiveisCompraConsumidor” e que tem como objetivo trazer todos os produtos disponíveis para a compra de um consumidor. A LojaServiceImpl (localizada em “br.com.livresbs.livres.service.impl”) implementa esse contrato e abstrai o fluxo de obter esses produtos.
 
-Controllers: Onde são definidas as rotas. Requisitando assim os serviços (Services) que serão executados conforme demandados
+O padrão de projeto não GOF utilizado foi o padrão do framework Spring Boot, onde a aplicação é dividida em quatro camadas: Controllers, Services, Implementações das Services e Repositories.
 
-Services: É a camada que terá os cabeçalhos dos métodos (Contratos de função).
+Controllers: Responsável por receber e validar a requisição, chamando serviços que vão executar as ações pedidas e respondendo a requisição apropriadamente.
 
-ServiceImpl: Onde sera "Impl"ementadas as Services.
+Services: Responsável por disponibilizar contratos de funções que abstraem um processo.
 
-Repository: Utilizaçãoi para comunicação/interação com o banco de dados.
+ServiceImpl: Responsável por implementar o contrato das Services.
+
+Repository: Responsável por fazer toda e qualquer interação com o banco de dados.
