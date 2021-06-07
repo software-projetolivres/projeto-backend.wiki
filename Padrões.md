@@ -15,3 +15,7 @@ Services: Responsável por disponibilizar contratos de funções que abstraem um
 ServiceImpl: Responsável por implementar o contrato das Services.
 
 Repository: Responsável por fazer toda e qualquer interação com o banco de dados.
+
+Foi utilizado o padrão de projeto Autowired Singleton do Spring através da anotação @Autowired que é um padrão responsável por realizar a injeção de dependências utilizando uma única instancia de classe usando o padrão Singleton.
+
+Foi utilizado também o padrão GOF Builder através da anotação @Builder do lombok, no qual é um padrão de projeto criacional, que permite a construção de objetos complexos passo a passo.
