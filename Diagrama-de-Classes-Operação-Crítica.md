@@ -1,1 +1,1 @@
-![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama%20de%20Classes%20Opera%C3%A7%C3%A3o%20Cr%C3%ADtica.png)
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/Diagrama/Diagrama/Diagrama%20de%20Classes%20Opera%C3%A7%C3%A3o%20Cr%C3%ADtica.png)
