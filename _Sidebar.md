@@ -4,7 +4,7 @@
 
 # Aplicação
 * [API]
-* [Diagramas]
+* Diagramas do Projeto
   * [Diagrama de Caso de Uso]
   * [Diagrama de Classes Operação Crítica]
   * [Diagrama de Componentes]
