@@ -1,6 +1,7 @@
 Cobrimos todas as classes de implementação de Services com testes unitários utilizando o JUnit e o Mockito por causa que essas classes contêm as regras de negócios da API sendo a parte mais importante. E também cobrimos todas as telas com testes de integração utilizando a extensão para navegador do Selenium IDE para poder testar o sistema como um todo.
 
 [Classes de teste unitario](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/java/br/com/livresbs/livres)
+
 [Arquivo de teste de integração](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/java/br/com/livresbs/livres)
 
 A adoção de testes visa solucionar dois problemas bem recorrentes que prejudicam o bom desempenho de um software. Eles são:
