@@ -10,6 +10,7 @@
   * [Diagrama de Componentes]
   * [Diagrama de implantação]
 * [Padrões de Projeto]
+* [Testes]
 
 [home]: https://github.com/software-projetolivres/projeto-backend/wiki/Home
 [Contribuições e Grupos de Trabalho]: https://github.com/software-projetolivres/projeto-backend/wiki/Contribui%C3%A7%C3%B5es-e-Grupos-de-Trabalho
@@ -19,3 +20,4 @@
 [Diagrama de Componentes]: https://github.com/software-projetolivres/projeto-backend/wiki/Diagrama-de-Componentes
 [Diagrama de implantação]: https://github.com/software-projetolivres/projeto-backend/wiki/Diagrama-de-implanta%C3%A7%C3%A3o
 [Padrões de Projeto]: https://github.com/software-projetolivres/projeto-backend/wiki/Padr%C3%B5es
+[Testes]: https://github.com/software-projetolivres/projeto-backend/wiki/Testes
