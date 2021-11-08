@@ -1,8 +1,10 @@
-Cobrimos todas as classes de implementação de Services com testes unitários utilizando o JUnit e o Mockito por causa que essas classes contêm as regras de negócios da API sendo a parte mais importante. E também cobrimos todas as telas com testes de integração utilizando a extensão para navegador do Selenium IDE para poder testar o sistema como um todo.
+Cobrimos todas as classes de implementação de Services e utilitárias do [projeto de backend](https://github.com/software-projetolivres/projeto-backend) com testes unitários utilizando o JUnit e o Mockito por causa que essas classes contêm as regras de negócios da API sendo a parte mais importante. 
 
-[Classes de teste unitario](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/java/br/com/livresbs/livres)
+E também cobrimos todas as telas do projeto de [projeto de frontend com VueJs](https://github.com/software-projetolivres/projeto-frontend-web) e o [projeto do aplicato com Flutter](https://github.com/software-projetolivres/projeto-aplicativo-flutter) com testes de integração utilizando a extensão para navegador do Selenium IDE para poder testar o sistema como um todo.
 
-[Arquivo de teste de integração](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/java/br/com/livresbs/livres)
+[Pasta com os testes unitarios](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/java/br/com/livresbs/livres)
+
+[Pasta com os testes de integração](https://github.com/software-projetolivres/projeto-backend/tree/main/src/test/testes_integracao)
 
 A adoção de testes visa solucionar dois problemas bem recorrentes que prejudicam o bom desempenho de um software. Eles são:
 
