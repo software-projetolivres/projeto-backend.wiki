@@ -17,4 +17,4 @@ Também deverá ser considerada a criação de uma base de dados específica par
 A caracterização se dará utilizando um algoritmo baseado em redes neurais artificiais,  treinada utilizando um banco de imagens pré-selecionadas para cada produto ofertado, de forma a aumentar a precisão.
 
 
-![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/ProcImg.png.png)
+![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/ProcImg.png)
