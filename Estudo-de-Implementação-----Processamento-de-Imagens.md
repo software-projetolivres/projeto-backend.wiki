@@ -16,5 +16,8 @@ Os processos que envolvem a obtenção dos produtos dos agricultores e montagem 
 Também deverá ser considerada a criação de uma base de dados específica para lidar com as funções acima. 
 A caracterização se dará utilizando um algoritmo baseado em redes neurais artificiais,  treinada utilizando um banco de imagens pré-selecionadas para cada produto ofertado, de forma a aumentar a precisão.
 
+Confira a imagem a seguir, presente em: [Esquema](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/ProcImg.png)
+
+***
 
 ![](https://github.com/software-projetolivres/projeto-backend/blob/main/docs/ProcImg.png)
