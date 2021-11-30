@@ -1,6 +1,3 @@
-
-# VISÃO COMPUTACIONAL - ESTUDO DE IMPLEMENTAÇÃO
-
 _Obs.: Este trabalho foi produzido conforme a solicitação da disciplina de Processamento de Imagens_.
 
 Os processos que envolvem a obtenção dos produtos dos agricultores e montagem das cestas podem ser caracterizados como um dos pilares do projeto Livres. Pensando nisso, o estudo realizado tem o objetivo de auxiliar esta etapa por meio do desenvolvimento de uma plataforma intermediária, que fará a categorização e contagem de um determinado produto. Para alcançar seu objetivo, a plataforma deverá contar com uma parte física (hardware) e uma parte de sistema (software), esta parte aborda apenas os aspectos ligados ao sistema utilizado, que deverá contar com as seguintes funções:
